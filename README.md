@@ -11,4 +11,4 @@ It's a professional, data-heavy interface built with React (using Create React A
 * CSS / JavaScript
 
 ---
-...by Nora
+...by sema
